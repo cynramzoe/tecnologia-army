@@ -3,13 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tecnologia Army - Nosotros</title>
+    <!-- Title corregido y optimizado para soluciones corporativas -->
+    <title>Equipamiento para Empresas y Oficinas | Tecnología Army - Trabajo</title>
+    <!-- Meta Description acorde al contenido de la página -->
+    <meta name="description" content="Soluciones tecnológicas para oficinas y empresas en Argentina. Racks para servidores, Mini PC de escritorio, impresoras 3D Creality y asesoramiento corporativo en Tecnología Army.">
     
     <!-- CSS de Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     
-    <!-- CSS propio (se mantiene después de Bootstrap para sobreescribir estilos) -->
-   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- CSS propio -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/main.css">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,22 +20,22 @@
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 </head>
 
-<!-- CAMBIO 1: Se suma 'site-container' para conectar con grid-template-areas del CSS -->
 <body class="body1 site-container">
 
- <header class="indexHeader" id="arriba">
+    <header class="indexHeader" id="arriba">
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
             <div class="container-fluid">
                 <a class="navbar-brand headerH1 fs-2 m-0" href="../index.html">TECNOLOGIA ARMY</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Toggle navigation">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Abrir menú de navegación">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse justify-content-end" id="menuNavegacion">
                     <ul class="navbar-nav mb-2 mb-lg-0 gap-lg-4 text-center">
                         <li class="nav-item"><a class="nav-link fs-4 text-white" href="../index.html">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link fs-4 text-white" href="./gaming.html">Gaming</a></li>
-                        <li class="nav-item"><a class="nav-link fs-4 text-white" href="#">Trabajo</a></li>
-                        <li class="nav-item"><a class="nav-link active fs-4 text-white" href="./nosotros.html">Nosotros</a></li>
+                        <!-- Enlace y clase active corregidos -->
+                        <li class="nav-item"><a class="nav-link active fs-4 text-white" href="./trabajo.html">Trabajo</a></li>
+                        <li class="nav-item"><a class="nav-link fs-4 text-white" href="./nosotros.html">Nosotros</a></li>
                         <li class="nav-item"><a class="nav-link fs-4 text-white" href="./ubicacion.html">Ubicación</a></li>
                     </ul>
                 </div>
@@ -40,37 +43,36 @@
         </nav>
     </header>
 
-
-    <!-- CAMBIO 3: Se reemplaza el tag <nav> por <main class="seccion-trabajo"> (corrección semántica clave) -->
     <main class="seccion-trabajo">
-        <h2>TRABAJAMOS CON LA ULTIMA TECNOLOGIA EN COMPUTACION PARA OFICINAS</h2>
+        <!-- Único H1 de la página -->
+        <h1>TRABAJAMOS CON LA ÚLTIMA TECNOLOGÍA EN COMPUTACIÓN PARA OFICINAS</h1>
 
-        <!-- CAMBIO 4: Se agrupan los productos horizontales en una sección estructurada -->
-        <section class="lista-productos-trabajo">
+        <section class="lista-productos-trabajo" aria-label="Equipamiento corporativo y de oficina">
             <!-- Producto 1 -->
             <article class="producto-card">
-                <img src="../assets/rackservidor.jpg" alt="Racks Servidores" class="imagen-producto">
+                <img src="../assets/rack-servidor.jpg" alt="Rack gabinete metálico para servidores y redes empresariales" class="imagen-producto">
                 <div class="texto-producto">
-                    <h3>RACKS PARA PEQUEÑAS Y GRANDES EMPRESAS</h3>
-                    <p>ASESÓRATE CON NUESTROS ESPECIALISTAS</p>
+                    <!-- H2 para mantener jerarquía directa debajo del H1 -->
+                    <h2>RACKS PARA PEQUEÑAS Y GRANDES EMPRESAS</h2>
+                    <p>Infraestructura de red y gabinetes rackeables para servidores con ventilación optimizada. Asesorate con nuestros especialistas para dimensionar tu sala de sistemas.</p>
                 </div>
             </article>
 
             <!-- Producto 2 -->
             <article class="producto-card">
-                <img src="../assets/impresora3d.jpg" alt="Impresora 3D" class="imagen-producto">
+                <img src="../assets/impresora-3d-creality.jpg" alt="Impresora 3D marca Creality sobre mesa de trabajo" class="imagen-producto">
                 <div class="texto-producto">
-                    <h3>IMPRESORA "CREALITY"</h3>
-                    <p>La más básica para comenzar a prototipar</p>
+                    <h2>IMPRESORA 3D CREALITY</h2>
+                    <p>Equipo de impresión 3D de alta precisión y fácil calibración, ideal para comenzar a prototipar piezas funcionales, maquetas y proyectos educativos o industriales.</p>
                 </div>
             </article>
 
             <!-- Producto 3 -->
             <article class="producto-card">
-                <img src="../assets/minipc3.jpg" alt="Mini PC 30GB 1TB" class="imagen-producto">
+                <img src="../assets/mini-pc-oficina.jpg" alt="Mini PC compacta de escritorio para oficina con 8GB de RAM y SSD de 256GB" class="imagen-producto">
                 <div class="texto-producto">
-                    <h3>MINI PC DE ESCRITORIO PARA OFICINA</h3>
-                    <p>8GB RAM - 256GB ALMACENAMIENTO SSD</p>
+                    <h2>MINI PC DE ESCRITORIO PARA OFICINA</h2>
+                    <p>Computadora ultracompacta y silenciosa equipada con 8GB de memoria RAM y 256GB de almacenamiento SSD NVMe. Bajo consumo energético y máximo ahorro de espacio en el puesto de trabajo.</p>
                 </div>
             </article>
         </section>
@@ -78,25 +80,25 @@
 
     <footer class="redescopy">
         <a href="#arriba" class="btn-arriba">Ir arriba</a>
-        <p class="copyr">Tecnologia Army© 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+        <p class="copyr">Tecnología Army © 2026. Todos los derechos reservados.</p>
 
-        <!-- CAMBIO 5: Agregado rel="noopener" por seguridad en links externos -->
         <div class="social-links">
-            <a href="https://www.instagram.com/rmeghella/?hl=es" target="_blank" rel="noopener">
-                <img class="iconinsta" src="../assets/social.png" alt="logo link instagram">
+            <a href="https://www.instagram.com/rmeghella/?hl=es" target="_blank" rel="noopener" aria-label="Visitar perfil de Instagram">
+                <img class="iconinsta" src="../assets/icono-instagram.png" alt="Ícono de Instagram de Tecnología Army">
             </a>
-            <a href="https://x.com/home" target="_blank" rel="noopener">
-                <img class="iconx" src="../assets/gorjeo.png" alt="logo link X">
+            <a href="https://x.com/home" target="_blank" rel="noopener" aria-label="Visitar perfil de X">
+                <img class="iconx" src="../assets/icono-x.png" alt="Ícono de X de Tecnología Army">
             </a>
         </div>
     </footer>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-  AOS.init({
-    duration: 800,
-    once: true
-  });
-</script>
-    </body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true
+      });
+    </script>
+</body>
 </html>
